@@ -1,0 +1,5 @@
+﻿name,price,price_old,discount_pct,currency,availability,brand,product_id,product_url,image_url,page,search_term
+WD My Passport 4TB USB 3.2 Gen 1 Portable Hard Drive,9300.0,12250.0,24.08,INR,In Stock,Western Digital,55501,https://mdcomputers.in/product/wd-my-passport-4tb,https://mdcomputers.in/image/cache/catalog/wd-my-passport-4tb-300x300.jpg,1,external harddrive
+Seagate One Touch 5TB External Hard Drive,11999.0,,,INR,Out Of Stock,Seagate,55502,https://mdcomputers.in/product/seagate-onetouch-5tb,https://mdcomputers.in/image/cache/catalog/seagate-onetouch-5tb-300x300.jpg,1,external harddrive
+WD Elements 2TB USB 3.0 Portable External Hard Drive,5499.0,7200.0,23.62,INR,,,12345,https://mdcomputers.in/index.php?route=product/product&product_id=12345,https://mdcomputers.in/image/cache/catalog/wd-elements-2tb-228x228.jpg,2,external harddrive
+Seagate Expansion 1TB Portable External Hard Drive,4150.0,,,INR,,,67890,https://mdcomputers.in/index.php?route=product/product&product_id=67890,https://mdcomputers.in/image/cache/catalog/seagate-expansion-1tb-228x228.jpg,2,external harddrive

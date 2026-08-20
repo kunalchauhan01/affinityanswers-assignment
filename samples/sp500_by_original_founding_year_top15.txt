@@ -1,0 +1,17 @@
+COMPANY                        LOCATION                  FOUNDED
+----------------------------------------------------------------
+BNY Mellon                     New York City, New York   1784
+Molson Coors Beverage Company  Chicago, Illinois         2005 (Molson 1786, Coors 1873)
+State Street Corporation       Boston, Massachusetts     1792
+JPMorgan Chase                 New York City, New York   2000 (1799 / 1871)
+DuPont                         Wilmington, Delaware      2017 (1802)
+Colgate-Palmolive              New York City, New York   1806
+Hartford (The)                 Hartford, Connecticut     1810
+Bunge Global                   Chesterfield, Missouri    1818
+Consolidated Edison            New York City, New York   1823
+KeyCorp                        Cleveland, Ohio           1825
+Citizens Financial Group       Providence, Rhode Island  1828
+McKesson Corporation           Irving, Texas             1833
+Deere & Company                Moline, Illinois          1837
+Procter & Gamble               Cincinnati, Ohio          1837
+Berkshire Hathaway             Omaha, Nebraska           1839
