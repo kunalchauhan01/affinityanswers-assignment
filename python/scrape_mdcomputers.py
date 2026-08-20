@@ -61,6 +61,7 @@ DEFAULT_USER_AGENT = (
 
 # Ordered by specificity. The strategy that finds the most containers wins.
 CONTAINER_SELECTORS = [
+    "div.product-grid-item",
     "div.product-layout div.product-thumb",
     "div.product-layout",
     "div.product-thumb",
@@ -70,6 +71,8 @@ CONTAINER_SELECTORS = [
 ]
 
 NAME_SELECTORS = [
+    "h3.product-entities-title a",
+    ".product-entities-title a",
     "div.name a",
     ".caption .name a",
     ".caption h4 a",
